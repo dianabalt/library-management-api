@@ -204,6 +204,7 @@ def update_book(book_id: int, updated_book: BookUpdate):
 # Deletes a book by ID.
 @router.delete(
     "/{book_id}",
+    response_model=DeleteBookResponse,
     status_code=status.HTTP_200_OK
 )
 def delete_book(book_id: int):

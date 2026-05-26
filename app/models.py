@@ -8,7 +8,7 @@ class BookCreate(BaseModel):
     author: str = Field(..., min_length=1, description="Author of the book") #requires minimum length of 1 to ensure author exists
     genre: str = Field(..., min_length=1, description="Genre of the book") #requires minimum length of 1 to ensure genre exists
     year_published: int = Field(..., gt=0, description="Year the book was published") #gt represents greater than 0 to ensure a positive year
-    isbn: str = Field(..., min_length=10, description="ISBN number of the book") #ISBN numbers are 10 or 13 characters long, so we  a minimum length of 10 is required
+    isbn: str = Field(..., min_length=10, description="ISBN number of the book") #ISBN numbers are 10 or 13 characters long, so a minimum length of 10 is required
 
 
 # This model represents the data needed when UPDATING an existing book.
